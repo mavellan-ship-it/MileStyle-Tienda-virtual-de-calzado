@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MileStyle - Admin Login</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin-body">
+<div style="padding: 20px; position: absolute; top: 0; left: 0;">
+        <a href="../index.html" style="color: #683ed1; text-decoration: none; font-weight: bold; background: white; padding: 10px 16px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); font-size: 14px; display: inline-flex; align-items: center; gap: 5px; transition: 0.3s;" onmouseover="this.style.background='#f6f0ff'" onmouseout="this.style.background='white'">
+            🏠 Volver a la Tienda
+        </a>
+    </div>
+
+    <div class="login-container">
+        <div class="login-card">
+            <h2>Panel Admin 🔒</h2>
+            <input type="text" id="usuario" placeholder="Usuario">
+            <input type="password" id="clave" placeholder="Contraseña">
+            <button id="btn-login">Ingresar</button>
+            <p class="error" id="mensaje-error">Usuario o contraseña incorrectos</p>
+        </div>
+    </div>
+
+    <script src="../js/admin.js"></script>
+</body>
+</html>

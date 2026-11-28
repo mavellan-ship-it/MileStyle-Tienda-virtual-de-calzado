@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin - Bitácora de Actividad</title>
+    <link rel="stylesheet" href="../css/admin.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body class="admin-body dashboard-body">
+
+    <header class="dashboard-header">
+        <h1>MileStyle Admin Bitácora 📋</h1>
+        <div style="display: flex; gap: 12px; align-items: center;">
+            <a href="admin-dashboard.html" class="btn-logout" style="background-color: #8e6cd1; text-decoration: none; display: inline-block; padding: 10px 15px; border-radius: 10px; color: white; font-weight: bold;">← Dashboard</a>
+            <button class="btn-logout" id="btn-cerrar">Cerrar Sesión</button>
+        </div>
+    </header>
+
+    <div class="dashboard-container">
+        
+        <div class="seccion-tabla">
+            <div class="contenedor-titulo-filtro" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
+                <div>
+                    <h2>📋 Historial de Acciones Recientes</h2>
+                    <p style="color: #666; font-size: 14px; margin: 5px 0 0 0;">Monitoreo en tiempo real de los eventos y transacciones del sistema.</p>
+                </div>
+                <button onclick="limpiarBitacoraCompleta()" class="btn-completar-pedido" style="margin: 0; padding: 10px 15px; font-size: 13px;">🗑️ Limpiar Historial</button>
+            </div>
+
+            <div class="tabla-contenedor" style="margin-top: 20px;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 250px;">🕒 Fecha u Hora</th>
+                            <th style="width: 220px;">⚡ Acción Realizada</th>
+                            <th>📝 Descripción Breve</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista-actividades">
+                        <tr>
+                            <td colspan="3" style="text-align: center; color: #888; padding: 20px; font-style: italic;">
+                                No se han registrado acciones importantes en el sistema todavía.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="../js/admin.js"></script>
+</body>
+</html>

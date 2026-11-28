@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CORRECCIÓN: Nos aseguramos de que apunte exactamente al archivo CSS que usas para Hombre y Mujer -->
+    <link rel="stylesheet" href="../css/Secciones.css">
+    <title>MileStyle-Niña</title>
+</head>
+
+<body>
+
+    <header>
+        <nav class="menu">
+            <p class="marca">MileStyle</p>
+            <a href="../index.html">Inicio</a>
+            <a href="hombre.html" class="enlace">Hombre</a>
+            <a href="Mujer.html" class="enlace">Mujer</a>
+            <a href="niña.html" class="enlace">Niña</a>
+            <a href="niño.html" class="enlace">Niño</a>
+            <a href="carrito.html" class="carrito"><img src="../img/carrito.png" alt="carrito"><span id="contador-carrito" style="background-color: #683ed1; color: white; border-radius: 50%; padding: 2px 7px; font-size: 12px; margin-left: 5px; font-weight: bold;">0</span></a>
+			<a href="admin-login.html" class="enlace" style="margin-left: 15px; font-weight: bold; color: #7b4ca0;">👤 Admin</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1>Niña</h1>
+
+        <p class="inicio">
+            Encuentra zapatos deportivos, casuales y sandalias
+            diseñados para brindar comodidad, diversión y estilo
+            en cada paso.
+        </p>
+
+        <!-- LADO IZQUIERDO: Filtros -->
+        <section class="catalogo">
+            <aside class="filtros">
+                <div style="margin-bottom: 20px; width: 100%;">
+        <input type="text" id="buscador" placeholder="Buscar zapato..." style="width: 100%; padding: 10px; border-radius: 15px; border: 2px solid #ffd6ec; outline: none; font-family: Arial, sans-serif;">
+    </div>
+                <h2>Categorias</h2>
+                <label>
+                    <input type="checkbox">
+                    Deportivo
+                </label>
+                <label>
+                    <input type="checkbox">
+                    Casual
+                </label>
+                <label>
+                    <input type="checkbox">
+                    Sandalias
+                </label>
+            </aside>
+        </section>
+
+        <!-- LADO DERECHO: Productos (Volvieron a su lugar original) -->
+        <section class="productos">
+            <article class="producto deportivo">
+                <img src="../img/deportivo niña 1.png" alt="Star Run">
+                <p>Star Run</p>
+                <p>$70.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Star Run" data-precio="70" data-imagen="../img/deportivo niña 1.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto casual">
+                <img src="../img/casual niña 1.png" alt="Sweet Bloom">
+                <p>Sweet Bloom</p>
+                <p>$30.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Sweet Bloom" data-precio="30" data-imagen="../img/casual niña 1.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto sandalia">
+                <img src="../img/sandalia niña 1.png" alt="Sunny Glow">
+                <p>Sunny Glow</p>
+                <p>$45.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Sunny Glow" data-precio="45" data-imagen="../img/sandalia niña 1.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto casual">
+                <img src="../img/casual niña 2.png" alt="Pink Dream">
+                <p>Pink Dream</p>
+                <p>$75.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Pink Dream" data-precio="75" data-imagen="../img/casual niña 2.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto deportivo">
+                <img src="../img/deportivo niña 2.png" alt="Sky Jump">
+                <p>Sky Jump</p>
+                <p>$72.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Sky Jump" data-precio="72" data-imagen="../img/deportivo niña 2.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto deportivo">
+                <img src="../img/deportivo niña 3.png" alt="Rainbow Fit">
+                <p>Rainbow Fit</p>
+                <p>$80.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Rainbow Fit" data-precio="80" data-imagen="../img/deportivo niña 3.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto sandalia">
+                <img src="../img/sandalia niña 2.png" alt="Little Daisy">
+                <p>Little Daisy</p>
+                <p>$50.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Little Daisy" data-precio="50" data-imagen="../img/sandalia niña 2.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto sandalia">
+                <img src="../img/sandalia niña 3.png" alt="Princess Shine">
+                <p>Princess Shine</p>
+                <p>$56.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Princess Shine" data-precio="56" data-imagen="../img/sandalia niña 3.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto casual">
+                <img src="../img/casual niña 3.png" alt="Little Star">
+                <p>Little Star</p>
+                <p>$65.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Little Star" data-precio="65" data-imagen="../img/casual niña 3.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto sandalia">
+                <img src="../img/sandalia niña 4.png" alt="Butterfly Step">
+                <p>Butterfly Step</p>
+                <p>$30.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Butterfly Step" data-precio="30" data-imagen="../img/sandalia niña 4.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto deportivo">
+                <img src="../img/deportivo niña 4.png" alt="Power Kids">
+                <p>Power Kids</p>
+                <p>$50.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Power Kids" data-precio="50" data-imagen="../img/deportivo niña 4.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto deportivo">
+                <img src="../img/deportivo niña 5.png" alt="Dream Sprint">
+                <p>Dream Sprint</p>
+                <p>$50.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Dream Sprint" data-precio="50" data-imagen="../img/deportivo niña 5.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto sandalia">
+                <img src="../img/sandalia niña 5.png" alt="Happy Summer">
+                <p>Happy Summer</p>
+                <p>$64.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Happy Summer" data-precio="64" data-imagen="../img/sandalia niña 5.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto casual">
+                <img src="../img/casual niña 4.png" alt="Candy Walk">
+                <p>Candy Walk</p>
+                <p>$45.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Candy Walk" data-precio="45" data-imagen="../img/casual niña 4.png">Agregar al carrito</button>
+            </article>
+
+            <article class="producto casual">
+                <img src="../img/casual niña 5.png" alt="Magic Steps">
+                <p>Magic Steps</p>
+                <p>$60.00</p>
+                <button type="button" class="agregar-carrito" data-nombre="Magic Steps" data-precio="60" data-imagen="../img/casual niña 5.png">Agregar al carrito</button>
+            </article>
+
+            <p class="final">
+                Sigue explorando nuestra colección y encuentra
+                el par perfecto para cada ocasión.
+            </p>
+            
+        </section>
+<img src="../img/promocion.png" alt="promo">
+        <footer>
+            <p>Gracias por visitar MileStyle 💖</p>
+            <p>telefono:04-6773345</p>
+            <p>servicioalcliente@MileStyle.com</p>
+            <p>Ecuador,Guayaquil</p>
+        </footer>
+	</main>
+    <script src="../js/carrito.js"></script>
+</body>
+</html>

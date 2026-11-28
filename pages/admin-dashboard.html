@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MileStyle - Dashboard Admin</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin-body dashboard-body">
+
+    <header class="dashboard-header">
+        <h1>MileStyle Admin Dashboard 🚀</h1>
+        <div style="display: flex; gap: 12px; align-items: center;">
+            <a href="admin_bitacora.html" class="btn-logout" style="background-color: #8e6cd1; text-decoration: none; display: inline-block; padding: 10px 15px; border-radius: 10px; color: white; font-weight: bold;">📋 Ver Bitácora</a>
+            <button class="btn-logout" id="btn-cerrar">Cerrar Sesión</button>
+        </div>
+    </header>
+
+    <div class="dashboard-container">
+        
+        <div class="card card-meta-progreso" style="margin-bottom: 25px; text-align: left; padding: 20px; background: white; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                <h4 style="margin: 0; color: #6b5b95; font-size: 15px; text-transform: uppercase; font-weight: bold;">🎯 Meta Mensual de Ventas (Objetivo: $2,000.00)</h4>
+                <span id="porcentaje-meta" style="font-weight: bold; color: #683ed1; font-size: 15px;">0%</span>
+            </div>
+            <div class="barra-progreso-contenedor" style="background: #f0e6f5; height: 16px; border-radius: 10px; overflow: hidden; width: 100%;">
+                <div id="barra-progreso-llenado" style="background: linear-gradient(90deg, #e4c1ff, #683ed1); height: 100%; width: 0%; transition: width 0.5s ease-in-out;"></div>
+            </div>
+        </div>
+
+        <div class="grid-stats">
+            <div class="card stat-card">
+                <h3>Total Ganancias</h3>
+                <p id="stat-ganancias">$0.00</p>
+            </div>
+            <div class="card stat-card" style="border-left-color: #ffd6ec;">
+                <h3>Clientes Registrados</h3>
+                <p id="stat-clientes">0</p>
+            </div>
+            <div class="card stat-card" style="border-left-color: #28a745;">
+                <h3>Zapatos en Stock</h3>
+                <p id="stat-stock">450</p>
+            </div>
+        </div>
+
+        <div class="seccion-tabla">
+            <h2>Pedidos y Datos de Clientes</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pedido</th>
+                        <th>Cliente</th>
+                        <th>Productos Comprados</th>
+                        <th>Total Pagado</th>
+                        <th>Método / Dirección</th>
+                        <th style="text-align: center; width: 110px;">Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-clientes"></tbody>
+            </table>
+        </div>
+
+        <div class="seccion-tabla">
+            <div class="contenedor-titulo-filtro">
+                <h2>Inventario de Productos en Stock</h2>
+                
+                <div class="grupo-filtro">
+                    <label for="filtro-categoria-stock">Ver Categoría:</label>
+                    <select id="filtro-categoria-stock">
+                        <option value="todos">🌟 Todos los productos (45)</option>
+                        <option value="hombre">🧔 Hombre</option>
+                        <option value="mujer">👩 Mujer</option>
+                        <option value="niña">👧 Niña</option>
+                        <option value="niño">👦 Niño</option>
+                    </select>
+                </div>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Modelo de Calzado</th>
+                        <th>Sección</th>
+                        <th>Tipo</th> 
+                        <th style="width: 140px;">Unidades</th>
+                        <th style="text-align: center; width: 120px;">Gestionar Stock</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-stock"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="../js/admin.js"></script>
+</body>
+</html>

@@ -1,1 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>MileStyle - Carrito</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/carrito.css">
+</head>
 
+<body>
+
+    <header>
+        <nav class="menu">
+            <p class="marca">MileStyle</p>
+
+            <a href="../index.html">Inicio</a>
+            <a href="hombre.html">Hombre</a>
+            <a href="Mujer.html">Mujer</a>
+            <a href="niña.html">Niña</a>
+            <a href="niño.html">Niño</a>
+
+            <a href="carrito.html">
+                <img src="../img/carrito.png" alt="Carrito">
+                <span id="contador-carrito" style="background-color: #683ed1; color: white; border-radius: 50%; padding: 2px 7px; font-size: 12px; margin-left: 5px; font-weight: bold;">0</span>
+				
+            </a>
+			<a href="admin-login.html" class="enlace" style="margin-left: 15px; font-weight: bold; color: #7b4ca0;">👤 Admin</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1>Mi Carrito</h1>
+
+        <p class="subtitulo">
+            Revisa los productos que has agregado antes de finalizar tu compra.
+        </p>
+
+        <!-- Aquí JavaScript insertará los productos -->
+        <section id="lista-carrito">
+
+        </section>
+
+        <section class="resumen">
+
+            <h2 id="total">
+                Total: $0
+            </h2>
+
+            <div class="acciones">
+
+                <button id="vaciar-carrito">
+                    Vaciar carrito
+                </button>
+
+                <button id="finalizar-compra">
+                    Finalizar compra
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Gracias por visitar MileStyle 💖</p>
+        <p>Telefono: 04-6773345</p>
+        <p>servicioalcliente@MileStyle.com</p>
+        <p>Ecuador, Guayaquil</p>
+    </footer>
+
+    <script src="../js/carrito.js"></script>
+
+</body>
+</html>
