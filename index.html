@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="css/inicio.css">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MileStyle</title>
+    </head>
+    <body>
+        <header>
+            <nav class="menu">
+                <p class="logo">MileStyle</p>
+                <a href="index.html"> Inicio</a>
+                <a href="pages/hombre.html">Hombre</a>
+                <a href="pages/Mujer.html">Mujer</a>
+                <a href="pages/niña.html">Niña</a> 
+                <a href="pages/niño.html">Niño</a> 
+                
+                <!-- El carrito se cierra de forma independiente -->
+                <a href="pages/carrito.html" class="carrito">
+                    <img src="img/carrito.png" alt="carrito">
+                    <span id="contador-carrito" style="background-color: #683ed1; color: white; border-radius: 50%; padding: 2px 7px; font-size: 12px; margin-left: 5px; font-weight: bold;">0</span>
+                </a>
+                
+                <!-- El botón de Admin ahora está fuera y libre -->
+                <a href="pages/admin-login.html" class="enlace-admin">👤 Admin</a>
+            </nav>
+        </header>
+        <main>
+            <section class="carrusel">
+    <div class="carrusel-track">
+        <div class="slide">
+            <img src="img/presentacion 1.png" class="imagen-carrusel">
+        </div>
+        <div class="slide">
+            <img src="img/presentacion 2.png" class="imagen-carrusel">
+        </div>
+    </div>
+</section>
+      <p class="bienvenida">Te damos la bienvenida a Milestyle, el espacio diseñado para quienes caminan con actitud y pisan fuerte en cada paso. Aquí no solo encuentras zapatos; encuentras el complemento perfecto para expresar tu personalidad todos los días.
+
+Explora nuestra colección exclusiva y llévate la comodidad y la tendencia que estabas buscando.</p>
+			
+            <section class="titulo-destacado">
+                <h1> Destacados</h1>
+            </section>
+            <section class="destacados">
+
+                <!-- PRODUCTO 1 -->
+                <article class="producto">
+                    <img src="img/formal 1.png" alt="Velvet Green">
+                    <p>Velvet Green</p>
+                    <p>$50.00</p>
+                    <button class="agregar-carrito" data-nombre="Velvet Green" data-precio="50" data-imagen="img/formal 1.png">Agregar al carrito</button>
+                </article>
+
+                <!-- PRODUCTO 2 -->
+                <article class="producto">
+                    <img src="img/deportivo 1.png" alt="Stella Run">
+                    <p>Stella Run</p>
+                    <p>$70.00</p>
+                    <button class="agregar-carrito" data-nombre="Stella Run" data-precio="70" data-imagen="img/deportivo 1.png">Agregar al carrito</button>
+                </article>
+
+                <!-- PRODUCTO 3 -->
+                <article class="producto">
+                    <img src="img/formal h 1.png" alt="Formal One">
+                    <p>Black Prestige</p>
+                    <p>$50.00</p>
+                    <button class="agregar-carrito" data-nombre="Black Prestige" data-precio="50" data-imagen="img/formal h 1.png">Agregar al carrito</button>
+                </article>
+
+                <!-- PRODUCTO 4 -->
+                <article class="producto">
+                    <img src="img/casual niña 1.png" alt="Sweet bloom">
+                    <p>Sweet bloom</p>
+                    <p>$30.00</p>
+                    <button class="agregar-carrito" data-nombre="Sweet bloom" data-precio="30" data-imagen="img/casual niña 1.png">Agregar al carrito</button>
+                </article>
+
+                <!-- PRODUCTO 5 -->
+                <article class="producto">
+                    <img src="img/sandalia niña 1.png" alt="Lady Rainbow">
+                    <p>Sunny Glow</p>
+                    <p>$45.00</p>
+                    <button class="agregar-carrito" data-nombre="Sunny Glow" data-precio="45" data-imagen="img/sandalia niña 1.png">Agregar al carrito</button>
+                </article>
+
+                <!-- PRODUCTO 6 -->
+                <article class="producto">
+                    <img src="img/sandalia 1.png" alt="Lady Fine">
+                    <p>Lady Fine</p>
+                    <p>$65.00</p>
+                    <button class="agregar-carrito" data-nombre="Lady Fine" data-precio="65" data-imagen="img/sandalia 1.png">Agregar al carrito</button>
+                </article>
+
+                <!-- PRODUCTO 7 -->
+                <article class="producto sandalia">
+                    <img src="img/sandalia h 4.png" alt="Adventure Sand">
+                    <p>Adventure Sand</p>
+                    <p>$64.00</p>
+                    <button class="agregar-carrito" data-nombre="Adventure Sand" data-precio="64" data-imagen="img/sandalia h 4.png">Agregar al carrito</button>
+                </article>
+
+                <!-- PRODUCTO 8 -->
+                <article class="producto">
+                    <img src="img/formal 2.png" alt="Aurora Glamour">
+                    <p>Aurora Glamour</p>
+                    <p>$100.00</p>
+                    <button class="agregar-carrito" data-nombre="Aurora Glamour" data-precio="100" data-imagen="img/formal 2.png">Agregar al carrito</button>
+                </article>
+
+            </section>
+			<div class="promo-banner-container" style="
+    background: linear-gradient(135deg, #ffd6ec 0%, #ffffff 50%, #e4c1ff 100%);
+    border: 3px solid #f0e6f5;
+    border-radius: 24px;
+    padding: 35px;
+    margin: 30px auto;
+    max-width: 1100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 10px 25px rgba(123, 76, 160, 0.08);
+    font-family: Arial, sans-serif;
+    position: relative;
+    overflow: hidden;
+">
+    <div style="
+        position: absolute;
+        top: -50px;
+        right: -30px;
+        width: 180px;
+        height: 180px;
+        background: rgba(228, 193, 255, 0.4);
+        border-radius: 50%;
+        z-index: 1;
+    "></div>
+
+    <div style="max-width: 65%; z-index: 2; position: relative;">
+        <span style="
+            background-color: #7b4ca0;
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        ">Promocion</span>
+        
+        <h2 style="color: #6b5b95; font-size: 32px; margin: 15px 0 10px 0; font-weight: bold; letter-spacing: -0.5px;">
+            ¡Descuento Automático del 30%! 👟✨
+        </h2>
+        
+        <p style="color: #7d6b9d; font-size: 15px; margin: 0; line-height: 1.6; font-weight: 500;">
+            Renueva tu clóset hoy con un 30% de descuento en absolutamente toda la tienda online. Tenis, sandalias, tacones, botas... lo que quieras, a un precio irresistible.
+        </p>
+    </div>
+
+    <div style="
+        background: linear-gradient(135deg, #7b4ca0 0%, #6b5b95 100%);
+        color: white;
+        padding: 25px;
+        border-radius: 50%;
+        width: 90px;
+        height: 90px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        box-shadow: 0 8px 20px rgba(107, 91, 149, 0.3);
+        z-index: 2;
+        border: 4px solid white;
+        text-align: center;
+    ">
+        <span style="font-size: 26px; line-height: 1; font-weight: 800;">30%</span>
+        <span style="font-size: 11px; text-transform: uppercase; margin-top: 3px; letter-spacing: 0.5px; font-weight: bold;">OFF</span>
+    </div>
+</div>
+        </main>
+        <footer>
+            <p>Gracias por visitar MileStyle 💖</p>
+            <p> telefono:04-6773345</p>
+            <p>servicioalcliente@MileStyle.com</p>
+            <p>Ecuador,Guayaquil</p>
+        </footer>
+
+        <!-- Enlace al script dentro de la carpeta js -->
+        <script src="js/carrito.js"></script>
+    </body>
+</html>
