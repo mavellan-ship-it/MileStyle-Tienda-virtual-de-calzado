@@ -1,0 +1,318 @@
+/* ===== GENERAL Y RESET ===== */
+* {
+    box-sizing: border-box; 
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fffafc;
+    padding-top: 100px; /* Espacio para el menú fijo */
+}
+
+/* ===== MENU ===== */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: white;
+    border-bottom: 6px solid transparent;
+    border-image: linear-gradient(90deg, #ffd6ec, #e4c1ff, #c9f0ff, #fff0b3);
+    border-image-slice: 1;
+    padding: 20px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.05);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.marca {
+    font-size: 30px;
+    font-weight: bold;
+    color: #7b4ca0;
+    margin: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #6b5b95;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #ffd6ec;
+    color: #8a4fff;
+}
+
+.menu img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+	
+    
+}
+.carrito {
+    margin-left: auto;
+}
+
+/* ===== ESTRUCTURA PRINCIPAL (EL TRUCO DE LAS DOS COLUMNAS) ===== */
+main {
+    max-width: 1600px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px;
+    display: grid;
+    /* Creamos 2 columnas: 240px a la izquierda y el resto a la derecha */
+    grid-template-columns: 240px 1fr; 
+    gap: 40px; /* Espacio entre categorías y productos */
+    
+}
+
+/* Estos elementos deben ocupar todo el ancho (ambas columnas) */
+main > img,
+h1,
+.inicio,
+footer {
+    grid-column: 1 / -1; 
+}
+
+main > img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    display: block;
+    
+    /* 1. Definimos un grosor de borde (por ejemplo, 6 píxeles) y estilo sólido */
+    border: 6px solid;
+    
+    /* 2. Aplicamos el degradado al borde y añadimos un 'slice' de 1 para que se estire correctamente */
+    border-image: linear-gradient(90deg, #ffd6ec, #e4c1ff, #c9f0ff, #fff0b3) 1;
+}
+    
+
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    color: #683ed1;
+    margin-top: 20px;
+}
+
+.inicio {
+    text-align: center;
+    margin: 10px 40px;
+    font-size: 18px;
+    color: #6b5b95;
+}
+
+/* ===== CATALOGO / CATEGORIAS (IZQUIERDA) ===== */
+.catalogo {
+    grid-column: 1 / 2; /* Lo anclamos en la columna 1 (izquierda) */
+    margin-top: 30px;
+}
+
+.filtros {
+    background-color: #fff0b3;
+    padding: 20px;
+    border-radius: 20px;
+    position: sticky; 
+    top: 120px;
+}
+
+.filtros h2 {
+    color: #7b4ca0;
+    margin-top: 0;
+}
+
+.filtros label {
+    display: block;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+/* ===== GRID DE PRODUCTOS (DERECHA) ===== */
+.productos {
+    grid-column: 2 / 3; /* Lo anclamos en la columna 2 (derecha) */
+    margin-top: 30px;
+    
+    display: grid;
+    /* Exactamente 3 en fila y pegaditos */
+    grid-template-columns: repeat(3, minmax(200px, 240px)); 
+    justify-content: center; 
+    gap: 20px; 
+}
+
+/* El texto de "Sigue explorando" */
+.productos .final {
+    grid-column: 1 / -1; /* Para que ocupe las 3 columnas y no rompa el diseño */
+    text-align: center;
+    margin: 40px 0;
+    font-size: 18px;
+    color: #6b5b95;
+}
+
+/* ===== TARJETAS HERMOSAS ===== */
+.producto {
+    background-color: white !important; 
+    border-radius: 25px; 
+    padding: 20px; 
+    text-align: center;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.15); 
+    border: 1px solid #f0f0f0; 
+    transition: 0.3s;
+    
+    
+    /* Para que el botón y texto queden bien alineados siempre */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 12px 30px rgba(0,0,0,0.2); 
+}
+
+/* ===== IMAGENES CUADRADITAS ===== */
+.producto img {
+    width: 110%;
+    height: 165px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10%;
+}
+
+.producto p {
+    margin: 8px 0;
+    color: #6b5b95;
+    font-weight: bold;
+}
+
+/* ===== BOTON ===== */
+button {
+    background-color: #ffd6ec;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #6b5b95;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #c9f0ff;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    border-top: 6px solid transparent;
+    border-image: linear-gradient(90deg, #ffd6ec, #e4c1ff, #c9f0ff, #fff0b3);
+    border-image-slice: 1;
+    width: 100%;
+    
+}
+
+footer p {
+    margin: 8px;
+    color: #6b5b95;
+}
+/* ===== DISEÑO RESPONSIVO PARA EL CATÁLOGO ===== */
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr; /* Rompe las 2 columnas, pasa a 1 sola fila vertical */
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .catalogo, .productos {
+        grid-column: 1 / -1; /* Ocupan todo el ancho de la pantalla */
+    }
+
+    .filtros {
+        position: static; /* Quita el menú pegajoso a los lados */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .productos {
+        grid-template-columns: repeat(2, 1fr); /* 2 productos por fila en tablets */
+    }
+}
+
+@media (max-width: 500px) {
+    .productos {
+        grid-template-columns: 1fr; /* 1 solo producto por fila en celulares */
+        justify-items: center;
+    }
+
+    .producto {
+        max-width: 280px; /* Evita que las tarjetas se estiren feo */
+        width: 100%;
+    }
+    
+    h1 {
+        font-size: 28px;
+    }
+}
+
+/* ==========================================
+   📱 AJUSTES RESPONSIVOS PARA LAS SECCIONES
+   ========================================== */
+.menu {
+    flex-wrap: wrap; /* Protege el menú de las secciones */
+}
+.carrito {
+    margin-left: auto;
+}
+.enlace {
+    margin-left: 15px;
+    white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+    body {
+        padding-top: 150px;
+    }
+    .menu {
+        justify-content: center;
+    }
+    .carrito {
+        margin-left: initial;
+    }
+    .productos {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important; /* Se adapta al tamaño del celular */
+    }
+}
+
+@media (max-width: 550px) {
+    body {
+        padding-top: 190px;
+    }
+    .marca {
+        width: 100%;
+        text-align: center;
+    }
+    .productos {
+        grid-template-columns: 1fr !important; /* Una sola columna en celulares */
+        justify-items: center;
+    }
+}

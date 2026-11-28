@@ -1,0 +1,382 @@
+/* ===== GENERAL Y RESET ===== */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fffafc;
+    padding-top: 100px;
+}
+
+/* ===== BARRA DE NAVEGACIÓN (MENU FIXED) ===== */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: white;
+    border-bottom: 6px solid transparent;
+    border-image: linear-gradient(
+        90deg,
+        #ffd6ec,
+        #e4c1ff,
+        #c9f0ff,
+        #fff0b3
+    );
+    border-image-slice: 1;
+    padding: 20px; /* Igualado con Secciones.css */
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.05);
+}
+
+.menu {
+    display: flex;
+    gap: 15px; /* Igualado con Secciones.css */
+    align-items: center;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #7b4ca0;
+    margin: 0;
+}
+
+/* ===== ENLACES DEL MENÚ ===== */
+a {
+    text-decoration: none;
+    color: #6b5b95;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 15px; /* Reducido a 15px para emparejar la altura */
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+a:hover {
+    background-color: #ffd6ec;
+    color: #8a4fff;
+}
+
+.links a {
+    text-decoration: none;
+    margin: 15px;
+    color: #5a4d6d;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: #ff69b4;
+}
+
+/* ===== CARRITO ===== */
+/* ===== CARRITO (CORREGIDO PARA QUE NO SE CORTE) ===== */
+.carrito {
+    margin-left: auto; /* Lo empuja a la derecha */
+    margin-right: 25px; /* ¡Esta es la solución! Le da un aire de espacio para que se vea completo */
+    display: flex;
+    align-items: center;
+}
+
+.carrito img {
+    width: 35px;
+    height: 26px;
+    object-fit: contain;
+}
+
+/* ===== CARRUSEL (DISEÑO DINÁMICO PARA JAVASCRIPT) ===== */
+.carrusel {
+    width: 100%;
+    overflow: hidden; /* Oculta la imagen que está esperando su turno */
+    position: relative;
+    border-radius: 20px; /* Bordes redondeados elegantes de la marca */
+    margin-bottom: 20px;
+}
+
+.carrusel-track {
+    display: flex;
+    width: 100%; /* Espacio horizontal total para las 2 imágenes */
+    transition: transform 0.6s ease-in-out; /* Hace que el movimiento de JS sea fluido */
+}
+
+.slide {
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.imagen-carrusel {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover; /* Evita que las fotos de los zapatos se deformen */
+    display: block;
+}
+
+/* ===== TÍTULOS ===== */
+.titulo-destacado h1 {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    color: #ff69b4;
+    font-size: 42px;
+}
+
+.Destacados h1 {
+    text-align: center;
+    margin-top: 40px;
+    color: #ff69b4;
+    font-size: 40px;
+}
+
+/* ===== CONTENEDOR PRODUCTOS ===== */
+.destacados {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 40px;
+}
+
+/* ===== TARJETAS ===== */
+.producto {
+    background-color: #ffffff;
+    border-radius: 25px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+}
+
+.producto img {
+    width: 100%;
+    height: 250px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 20px;
+    background-color: #fff7fb;
+}
+
+.producto p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #6b5b95;
+}
+
+.producto button {
+    margin-top: 15px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 20px;
+    background-color: #ffd6ec;
+    color: #6b5b95;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.producto button:hover {
+    background-color: #c9f0ff;
+}
+
+/* ===== SECCIÓN PROMOCIONES ===== */
+.Promociones {
+    width: 90%;
+    margin: 60px auto;
+    background: linear-gradient(
+        135deg,
+        #ffd6ec,
+        #e4c1ff,
+        #c9f0ff,
+        #fff0b3
+    );
+    padding: 30px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+.Promociones img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.Promociones p {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #6b5b95;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    margin-top: 60px;
+    background-color: white;
+    border-top: 6px solid transparent;
+    border-image: linear-gradient(
+        90deg,
+        #ffd6ec,
+        #e4c1ff,
+        #c9f0ff,
+        #fff0b3
+    );
+    border-image-slice: 1;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0px -3px 10px rgba(0,0,0,0.05);
+}
+
+footer p {
+    margin: 10px;
+    color: #6b5b95;
+    font-size: 18px;
+}
+/* ===== SECCIÓN DE BIENVENIDA (ESTILO MILESTYLE) ===== */
+.bienvenida {
+    max-width: 900px;
+    margin: 40px auto 20px auto; /* Lo centra y le da separación con los destacados */
+    padding: 30px;
+    background-color: #ffffff; /* Fondo blanco limpio */
+    
+    /* Borde sutil con el degradado de tu marca */
+    border: 3px solid transparent;
+    border-image: linear-gradient(135deg, #ffd6ec, #e4c1ff, #c9f0ff);
+    border-image-slice: 1;
+    border-radius: 20px; /* Nota: si usas border-image, el navegador puede ignorar el redondeado. 
+                           Si quieres que sea 100% redondo, puedes quitar border-image y usar: border: 2px solid #f0e6f5; */
+    
+    box-shadow: 0px 8px 20px rgba(123, 76, 160, 0.05); /* Sombra morada muy suave */
+    
+    /* Estilo del texto */
+    color: #6b5b95; /* Tu morado característico */
+    font-size: 18px;
+    line-height: 1.8; /* Espaciado entre líneas para que sea muy cómodo de leer */
+    text-align: center;
+    white-space: pre-line; /* Respeta los saltos de línea que pusiste en el HTML */
+    
+    /* Animación de aparición suave */
+    animation: aparecerBienvenida 1s ease-out;
+}
+
+/* Efecto sutil al pasar el mouse por encima */
+.bienvenida:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 12px 25px rgba(123, 76, 160, 0.1);
+    transition: 0.3s ease;
+}
+
+/* Animación Keyframes */
+@keyframes aparecerBienvenida {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ===== DISEÑO RESPONSIVO PARA LA PÁGINA DE INICIO ===== */
+@media (max-width: 900px) {
+    .menu {
+        flex-wrap: wrap; /* Permite que los enlaces bajen si no entran */
+        justify-content: center;
+        gap: 10px;
+    }
+    
+    header {
+        padding: 15px;
+    }
+
+    .carrito {
+        margin-right: 0; /* Centra el carrito en móviles */
+    }
+
+    .destacados {
+        grid-template-columns: repeat(2, 1fr); /* 2 columnas en tablets */
+        padding: 20px;
+    }
+
+    .imagen-carrusel, .Promociones img {
+        max-height: 300px; /* Fotos más pequeñas en pantallas chicas */
+    }
+
+    .titulo-destacado h1, .Destacados h1 {
+        font-size: 30px; /* Reducir tamaño de letra */
+    }
+}
+
+@media (max-width: 500px) {
+    .destacados {
+        grid-template-columns: 1fr; /* 1 sola columna en celulares */
+    }
+    
+    .logo {
+        font-size: 26px;
+    }
+    
+    a {
+        font-size: 15px;
+        padding: 8px 12px;
+    }
+}
+/* ===== AJUSTE DE ALINEACIÓN PARA EL BOTÓN ADMIN ===== */
+.enlace-admin {
+    font-weight: bold; 
+    color: #7b4ca0;
+    margin-right: 15px; /* Evita que choque con el borde derecho de la pantalla */
+    white-space: nowrap; /* Impide que el texto se rompa en dos líneas */
+
+}
+/* ==========================================
+   📱 AJUSTES RESPONSIVOS PARA EL MENÚ DE INICIO
+   ========================================== */
+header {
+    padding: 15px 20px;
+}
+.menu {
+    flex-wrap: wrap; /* Evita que el menú se rompa si la pantalla es chica */
+}
+.carrito {
+    margin-left: auto; /* Empuja el carrito y el admin a la derecha siempre */
+}
+.enlace {
+    margin-left: 15px;
+    white-space: nowrap; /* Evita que el botón de Admin se parta en dos líneas */
+}
+
+@media (max-width: 850px) {
+    body {
+        padding-top: 150px; /* Da más espacio arriba si el menú se vuelve más alto */
+    }
+    .menu {
+        justify-content: center; /* Centra los elementos si la pantalla es mediana */
+    }
+    .carrito {
+        margin-left: initial; /* Acomoda el carrito orgánicamente en tablets */
+    }
+}
+
+@media (max-width: 550px) {
+    body {
+        padding-top: 190px; /* Espacio extra para celulares pequeños */
+    }
+    .logo {
+        width: 100%;
+        text-align: center; /* Centra el logo arriba en celulares */
+    }
+    .destacados {
+        grid-template-columns: 1fr; /* Muestra los productos destacados en 1 sola columna limpia */
+        justify-items: center;
+    }
+}
+.enlace {
+    margin-left: 15px;
+    font-weight: bold;
+    color: #7b4ca0;
+    text-decoration: none;
+    white-space: nowrap; /* Evita que el texto '👤 Admin' se parta feo */
+}

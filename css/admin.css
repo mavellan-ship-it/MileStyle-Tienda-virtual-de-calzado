@@ -1,1 +1,315 @@
+/* Estilos Globales para el Módulo de Admin */
+.admin-body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #ffd6ec;
+    color: #333;
+}
+
+/* Pantalla de Login */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 300px;
+}
+
+.login-card h2 {
+    color: #683ed1;
+    margin-bottom: 20px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid #ffd6ec;
+    border-radius: 10px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.login-card button {
+    width: 100%;
+    background: #683ed1;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.login-card button:hover {
+    background: #522fa3;
+}
+
+.login-card .error {
+    color: red;
+    font-size: 14px;
+    display: none;
+    margin-top: 10px;
+}
+
+/* Pantalla del Dashboard (Panel) */
+.dashboard-body {
+    background-color: #f8f9fa;
+}
+
+.dashboard-header {
+    background: #683ed1;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard-container {
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.grid-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+    border-left: 5px solid #683ed1;
+}
+
+.stat-card h3 {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.stat-card p {
+    margin: 10px 0 0;
+    font-size: 28px;
+    font-weight: bold;
+    color: #683ed1;
+}
+
+.seccion-tabla {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+}
+
+.seccion-tabla h2 {
+    color: #683ed1;
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: left;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #ffd6ec;
+    color: #683ed1;
+}
+
+.btn-logout {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+/* ==========================================================================
+   ⚙️ ESTILOS PARA UNIFICAR EL TAMAÑO Y DISEÑO DE AMBAS TABLAS
+   ========================================================================== */
+
+/* Estructura limpia para el título y el selector de categorías */
+.contenedor-titulo-filtro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.contenedor-titulo-filtro h2 {
+    margin: 0;
+}
+
+.grupo-filtro {
+    display: flex;
+    align-items: center;
+}
+
+.grupo-filtro label {
+    font-weight: bold;
+    margin-right: 10px;
+    color: #6b5b95;
+    font-size: 14px;
+}
+
+.grupo-filtro select {
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: 2px solid #ffd6ec;
+    outline: none;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    font-weight: bold;
+    color: #333;
+    background-color: white;
+    transition: border-color 0.2s;
+}
+
+.grupo-filtro select:focus {
+    border-color: #683ed1;
+}
+
+/* Forzar que todas las tablas del panel compartan dimensiones y comportamientos idénticos */
+.seccion-tabla table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: white;
+    font-size: 14px; /* Mismo tamaño de letra para ambas */
+    table-layout: fixed; /* Evita que las celdas se estiren de más desproporcionadamente */
+}
+
+.seccion-tabla th, 
+.seccion-tabla td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #f0e6f5;
+    word-wrap: break-word; /* Rompe el texto si es muy largo para no deformar la fila */
+}
+
+.seccion-tabla th {
+    background-color: #fcf8ff;
+    color: #683ed1;
+    font-weight: bold;
+}
+
+.seccion-tabla tbody tr:hover {
+    background-color: #fdfaee; /* Efecto hover idéntico */
+}/* ==========================================================================
+   🚀  (ESTILOS COMPLEMENTARIOS)
+   ========================================================================== */
+
+/* Botones rápidos de control de stock (+ / -) */
+.btn-stock-control {
+    background: #fcf8ff;
+    border: 2px solid #f0e6f5;
+    color: #683ed1;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.btn-stock-control:hover {
+    background: #683ed1;
+    color: white;
+    border-color: #683ed1;
+}
+
+/* Botón de eliminar o completar pedido */
+.btn-completar-pedido {
+    background: #fff0f0;
+    border: 1px solid #ffd1d1;
+    color: #d9534f;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: block;
+    margin: 0 auto;
+}
+.btn-completar-pedido:hover {
+    background: #d9534f;
+    color: white;
+    border-color: #d9534f;
+}
+
+/* ==========================================
+   📱 AJUSTES RESPONSIVOS PARA EL DASHBOARD DE ADMIN
+   ========================================== */
+.seccion-tabla {
+    width: 100%;
+    overflow-x: auto; /* IMPORTANTE: Permite deslizar las tablas de lado si la pantalla es muy chica sin romper el diseño */
+    -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 768px) {
+    .dashboard-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    .dashboard-container {
+        padding: 15px;
+    }
+    .grid-stats {
+        grid-template-columns: 1fr; /* Las tarjetas de ganancias y stock se ponen una debajo de otra */
+    }
+    .contenedor-titulo-filtro {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+.contenedor > div:first-of-type{
+display:flex; justify-content: space-between; align-items: center; margin-bottom: 25px;}
+
+.contenedor > div:first-of-type .btn-completar-pedido{ 
+margin: 0;}
+.contenedor > h2 { color: #683ed1; 
+margin-bottom: 5px;}
+.contenedor > p {
+	color:#666;
+	font-size: 14px;
+  margin-bottom: 30px;}
+#lista-actividades tr:hover{
+background-color: #fff9fc;}
+#lista-actividades td: first-child{
+	font-family: monospace;
+	font-size: 14px;
+font-weight:bold;}
+
 

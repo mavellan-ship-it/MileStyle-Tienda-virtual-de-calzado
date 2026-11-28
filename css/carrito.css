@@ -1,0 +1,263 @@
+/* ===== GENERAL Y RESET (Igual a Secciones) ===== */
+* {
+    box-sizing: border-box; 
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fffafc;
+    padding-top: 100px; /* Espacio para el menú fijo */
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+main {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+/* ===== ENCABEZADOS Y TEXTOS ===== */
+h1 {
+    text-align: center;
+    font-size: 40px;
+    color: #683ed1; /* Color unificado de Secciones */
+    margin-top: 20px;
+}
+
+.subtitulo {
+    text-align: center;
+    margin: 10px 40px 30px 40px;
+    font-size: 18px;
+    color: #6b5b95;
+}
+
+/* ===== MENU / HEADER (Copiado de Secciones) ===== */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: white;
+    border-bottom: 6px solid transparent;
+    border-image: linear-gradient(90deg, #ffd6ec, #e4c1ff, #c9f0ff, #fff0b3);
+    border-image-slice: 1;
+    padding: 20px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.05);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.marca {
+    font-size: 30px;
+    font-weight: bold;
+    color: #7b4ca0;
+    margin: 0;
+}
+
+/* ===== ENLACES DEL MENÚ ===== */
+.menu a {
+    text-decoration: none;
+    color: #6b5b95;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #ffd6ec;
+    color: #8a4fff;
+}
+
+.menu img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
+
+/* ===== SOLUCIÓN: EMPUJAR EL CARRITO Y EL ADMIN A LA DERECHA ===== */
+
+/* Seleccionamos el enlace del carrito (el penúltimo elemento antes del admin) */
+.menu a:nth-last-child(2) {
+    margin-left: auto; /* Empuja este enlace y el que le sigue al extremo derecho */
+}
+
+/* Ajustes estéticos para el enlace Admin */
+.enlace {
+    margin-left: 5px; /* Un espacio sutil respecto al icono del carrito */
+    white-space: nowrap;
+}
+
+
+/* ===== DISEÑO PROPIO DEL CARRITO (Estilo Tarjetas) ===== */
+#lista-carrito {
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.item-carrito {
+    background-color: white;
+    border-radius: 25px;
+    padding: 20px;
+    margin-bottom: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+}
+
+.item-carrito img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.info {
+    flex: 1;
+}
+
+.info h3 {
+    color: #7b4ca0;
+    margin: 0 0 10px 0;
+}
+
+.info p {
+    color: #6b5b95;
+    font-weight: bold;
+    margin: 0;
+}
+
+.resumen {
+    text-align: center;
+    margin: 40px;
+}
+
+#total {
+    color: #7b4ca0;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.acciones {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+/* ===== BOTONES (Estilo Unificado de Secciones) ===== */
+button {
+    background-color: #ffd6ec;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #6b5b95;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #c9f0ff;
+}
+
+
+/* ===== FOOTER (Copiado de Secciones) ===== */
+footer {
+    background-color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    border-top: 6px solid transparent;
+    border-image: linear-gradient(90deg, #ffd6ec, #e4c1ff, #c9f0ff, #fff0b3);
+    border-image-slice: 1;
+    width: 100%;
+}
+
+footer p {
+    margin: 8px;
+    color: #6b5b95;
+}
+/* ===== DISEÑO RESPONSIVO PARA EL CARRITO ===== */
+@media (max-width: 768px) {
+    main {
+        padding: 20px;
+    }
+
+    .item-carrito {
+        flex-direction: column; /* Apila todo de forma vertical en el celular */
+        text-align: center;
+        padding: 15px;
+    }
+
+    .item-carrito img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .control-unidades {
+        margin-right: 0 !important; /* Centra los botones de + y - */
+        margin-top: 10px;
+        justify-content: center;
+    }
+
+    .eliminar {
+        width: 100%; /* Botón de eliminar ancho completo en celular */
+        margin-top: 10px;
+    }
+
+    .acciones {
+        flex-direction: column; /* Botones de vaciar y pagar uno abajo del otro */
+        gap: 10px;
+    }
+    
+    h1 {
+        font-size: 30px;
+    }
+}
+/* ==========================================
+   📱 AJUSTES RESPONSIVOS PARA EL MENÚ DEL CARRITO
+   ========================================== */
+.menu {
+    flex-wrap: wrap;
+}
+.carrito {
+    margin-left: auto;
+}
+.enlace {
+    margin-left: 15px;
+    white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+    body {
+        padding-top: 150px;
+    }
+    .menu {
+        justify-content: center;
+    }
+    .carrito {
+        margin-left: initial;
+    }
+}
+
+@media (max-width: 550px) {
+    body {
+        padding-top: 190px;
+    }
+    header .menu p { /* Modifica el texto/logo del carrito */
+        width: 100%;
+        text-align: center;
+    }
+}
